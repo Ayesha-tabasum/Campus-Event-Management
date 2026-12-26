@@ -1,0 +1,171 @@
+
+.about-section {
+  padding: 100px 20px;
+  background: var(--surface);
+}
+
+.about-container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+}
+
+/* Heading */
+
+.about-heading {
+  max-width: 750px;
+  margin: 0 auto 65px;
+  text-align: center;
+}
+
+.about-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 18px;
+}
+
+.about-heading h2 {
+  font-size: clamp(32px, 5vw, 48px);
+  color: var(--text-primary);
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.about-heading h2 span {
+  color: var(--primary);
+}
+
+.about-heading p {
+  color: var(--text-secondary);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* Main Content */
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+}
+
+/* Mission Card */
+
+.about-info {
+  padding: 40px;
+  background: var(--primary);
+  color: white;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.about-icon {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: var(--radius-md);
+  margin-bottom: 25px;
+}
+
+.about-info h3 {
+  font-size: 28px;
+  margin-bottom: 18px;
+}
+
+.about-info p {
+  font-size: 15px;
+  line-height: 1.9;
+  opacity: 0.95;
+}
+
+.about-highlight {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 30px;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Feature Cards */
+
+.about-features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.about-feature-card {
+  padding: 25px 20px;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.about-feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+}
+
+.feature-icon {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  background: var(--surface);
+  border-radius: 12px;
+  margin-bottom: 18px;
+}
+
+.about-feature-card h4 {
+  color: var(--text-primary);
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.about-feature-card p {
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+  .about-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-section {
+    padding: 70px 18px;
+  }
+
+  .about-heading {
+    margin-bottom: 40px;
+  }
+
+  .about-features {
+    grid-template-columns: 1fr;
+  }
+
+  .about-info {
+    padding: 28px;
+  }
+}

@@ -1,0 +1,88 @@
+
+
+/* ==============================
+   GLOBAL THEME VARIABLES
+================================ */
+
+:root {
+
+  /* Primary Colors */
+  --primary: #4F46E5;
+  --primary-dark: #3730A3;
+  --primary-light: #818CF8;
+
+  /* Secondary Colors */
+  --secondary: #F59E0B;
+  --secondary-light: #FDE68A;
+
+  /* Background Colors */
+  --background: #F8FAFC;
+  --surface: #FFFFFF;
+
+  /* Text Colors */
+  --text-primary: #1E293B;
+  --text-secondary: #64748B;
+
+  /* Border */
+  --border: #E2E8F0;
+
+  /* Status Colors */
+  --success: #16A34A;
+  --danger: #DC2626;
+
+  /* Typography */
+  --font-primary: 'Inter', sans-serif;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0,0,0,0.05);
+  --shadow-md: 0 8px 24px rgba(0,0,0,0.08);
+
+  /* Layout */
+  --container-width: 1200px;
+
+}
+
+/* ==============================
+   GLOBAL RESET
+================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-primary);
+  background-color: var(--background);
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}    

@@ -1,0 +1,373 @@
+
+/* =========================
+   REGISTRATION SECTION
+========================= */
+
+.registration-section {
+  width: 100%;
+  padding: 90px 24px;
+  background: #F8F7FF;
+  box-sizing: border-box;
+}
+
+.registration-container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  align-items: center;
+  gap: 45px;
+}
+
+
+/* =========================
+   LEFT INFORMATION CARD
+========================= */
+
+.registration-info {
+  width: 100%;
+  max-width: 520px;
+  padding: 42px 35px;
+  box-sizing: border-box;
+  background: linear-gradient(145deg, #EEF2FF, #F3EFFF);
+  border: 1px solid #E0E7FF;
+  border-radius: 24px;
+  box-shadow: 0 12px 35px rgba(79, 70, 229, 0.07);
+}
+
+.registration-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: #FFFFFF;
+  color: var(--primary);
+  border: 1px solid #E0E7FF;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.registration-info h2 {
+  font-size: clamp(32px, 4vw, 46px);
+  line-height: 1.2;
+  color: var(--text-primary);
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.registration-info h2 span {
+  color: var(--primary);
+}
+
+.registration-info > p {
+  margin-top: 20px;
+  font-size: 15px;
+  line-height: 1.9;
+  color: var(--text-secondary);
+}
+
+
+/* =========================
+   BENEFITS
+========================= */
+
+.registration-benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 32px;
+}
+
+.benefit-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 14px 16px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  color: var(--text-primary);
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.benefit-item:hover {
+  transform: translateX(5px);
+  border-color: #C7D2FE;
+  box-shadow: 0 5px 15px rgba(79, 70, 229, 0.07);
+}
+
+.benefit-item svg {
+  color: #16A36A;
+  flex-shrink: 0;
+}
+
+
+/* =========================
+   FORM CARD
+========================= */
+
+.registration-form-card {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  background: #FFFFFF;
+  padding: 38px;
+  border: 1px solid #EAECF2;
+  border-radius: 22px;
+  box-shadow: 0 12px 35px rgba(31, 41, 55, 0.07);
+}
+
+.form-heading {
+  margin-bottom: 28px;
+}
+
+.form-heading h3 {
+  font-size: 25px;
+  color: var(--text-primary);
+  font-weight: 800;
+}
+
+.form-heading p {
+  color: var(--text-secondary);
+  font-size: 14px;
+  margin-top: 7px;
+  line-height: 1.6;
+}
+
+
+/* =========================
+   FORM GROUP
+========================= */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+
+/* =========================
+   INPUT WRAPPER
+========================= */
+
+.input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0 14px;
+  border: 1px solid #E2E5EC;
+  border-radius: 12px;
+  background: #FFFFFF;
+  transition: 0.3s;
+}
+
+.input-wrapper:focus-within {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.09);
+}
+
+.input-wrapper svg {
+  color: #8490A3;
+  flex-shrink: 0;
+}
+
+.input-wrapper input {
+  width: 100%;
+  min-width: 0;
+  height: 49px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 14px;
+}
+
+.input-wrapper input::placeholder {
+  color: #94A3B8;
+}
+
+
+/* =========================
+   SELECT
+========================= */
+
+.form-group select {
+  width: 100%;
+  height: 49px;
+  box-sizing: border-box;
+  padding: 0 14px;
+  border: 1px solid #E2E5EC;
+  border-radius: 12px;
+  background: #FFFFFF;
+  color: var(--text-primary);
+  font-size: 14px;
+  outline: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-group select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.09);
+}
+
+
+/* =========================
+   FORM MESSAGES
+========================= */
+
+.form-message {
+  padding: 13px 15px;
+  border-radius: 12px;
+  font-size: 13px;
+  margin-bottom: 18px;
+  line-height: 1.6;
+}
+
+.form-message.success {
+  background: #DCFCE7;
+  color: #166534;
+  border: 1px solid #BBF7D0;
+}
+
+.form-message.error {
+  background: #FEE2E2;
+  color: #991B1B;
+  border: 1px solid #FECACA;
+}
+
+
+/* =========================
+   SUBMIT BUTTON
+========================= */
+
+.registration-submit-btn {
+  width: 100%;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border: none;
+  border-radius: 12px;
+  background: var(--primary);
+  color: #FFFFFF;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.registration-submit-btn:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+.form-note {
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 12px;
+  margin-top: 17px;
+  line-height: 1.6;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+  .registration-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .registration-info {
+    max-width: 100%;
+  }
+
+  .registration-form-card {
+    max-width: 100%;
+  }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .registration-section {
+    padding: 55px 16px;
+  }
+
+  .registration-info {
+    padding: 30px 22px;
+    border-radius: 18px;
+  }
+
+  .registration-info h2 {
+    font-size: 34px;
+  }
+
+  .registration-info > p {
+    font-size: 14px;
+  }
+
+  .registration-benefits {
+    gap: 12px;
+    margin-top: 25px;
+  }
+
+  .benefit-item {
+    padding: 12px;
+    font-size: 13px;
+  }
+
+  .registration-form-card {
+    padding: 25px 18px;
+    border-radius: 18px;
+  }
+
+  .form-heading h3 {
+    font-size: 22px;
+  }
+}
+
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 360px) {
+  .registration-section {
+    padding: 40px 12px;
+  }
+
+  .registration-info {
+    padding: 25px 17px;
+  }
+
+  .registration-info h2 {
+    font-size: 29px;
+  }
+
+  .registration-form-card {
+    padding: 20px 14px;
+  }
+}
